@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\entity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\entity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\categoryproductapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\categoryproductapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\dtos\\productupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\dtos\\productupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|c:\\users\\ashut\\onedrive\\desktop\\fbs\\dotnet fullstack\\entity freamwork\\categoryproductapi\\categoryproductapi\\categoryproductapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{224CD290-7580-4ADF-BF0F-5B20877C20C0}|CategoryProductAPI\\CategoryProductAPI.csproj|solutionrelative:categoryproductapi\\categoryproductapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "CategoryProductAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:55:15.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\DTOs\\ProductUpdate.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\DTOs\\ProductUpdate.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\DTOs\\ProductUpdate.cs",
+              "RelativeToolTip": "CategoryProductAPI\\DTOs\\ProductUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:39:45.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Entity\\Product.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Entity\\Product.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Entity\\Product.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Entity\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:38:46.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Entity\\Category.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Entity\\Category.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Entity\\Category.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Entity\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:33:10.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryProductAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\CategoryProductAPI.csproj",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\CategoryProductAPI.csproj",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\CategoryProductAPI.csproj",
+              "RelativeToolTip": "CategoryProductAPI\\CategoryProductAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-28T17:29:22.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Program.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:27:18.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:37:53.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\appsettings.json",
+              "RelativeToolTip": "CategoryProductAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T17:25:59.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:40:48.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:41:49.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CategoryProductAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:26:46.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CategoryProductAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T17:27:11.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryProductAPI",
+              "DocumentMoniker": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\CategoryProductAPI.csproj",
+              "RelativeDocumentMoniker": "CategoryProductAPI\\CategoryProductAPI.csproj",
+              "ToolTip": "C:\\Users\\ashut\\OneDrive\\Desktop\\FBS\\Dotnet Fullstack\\Entity Freamwork\\CategoryProductAPI\\CategoryProductAPI\\CategoryProductAPI.csproj",
+              "RelativeToolTip": "CategoryProductAPI\\CategoryProductAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-28T17:23:49.33Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
